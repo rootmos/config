@@ -56,3 +56,5 @@ if [ -d "$SCRIPTS_DIR" ]; then
     # shellcheck source=/dev/null
     . <("$SCRIPTS_DIR/network" -C)
 fi
+
+export BE_ON_TIME_CONFIG_DIR="$HOME_GIT_DIR/rutin/be-on-time"

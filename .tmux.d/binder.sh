@@ -20,8 +20,8 @@ project() {
     tmux send-keys -t 2 "C-l" "h"
 }
 
-tmux new-window -n "lit" -c "$L/lit"
-tmux split-window -h -c "$L/private/lit"
+tmux new-window -n "lit" -c "$L"
+#tmux split-window -h -c "$L
 
 window "$MAN"
 project "$HOME_GIT_DIR/rootmos.tex"
@@ -33,7 +33,6 @@ case "$TMX_SESSION" in
     L)
         window "$L"
         project "$L/vfu1"
-        project "$L/oau278"
         project "$L/oau282"
         ;;
     anteckningar)

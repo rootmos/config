@@ -6,6 +6,8 @@ alias g="git"
 alias c="continuously --"
 alias ckgo="c k go"
 
+alias pl="playlist"
+
 alias dv='keymap code'
 alias se='keymap se'
 alias sv='keymap se'
@@ -35,6 +37,7 @@ alias gpp="g pp"
 alias gr="g r"
 alias gs="g s"
 alias gss="g ss"
+alias fza="f za"
 
 alias activate="eval \$(poetry env activate)"
 alias a=activate
