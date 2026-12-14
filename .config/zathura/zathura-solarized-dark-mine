@@ -1,0 +1,23 @@
+# original by https://github.com/lennonwoo/zathura-solarized
+set notification-error-bg       "#586e75" # base01  # seem not work
+set notification-error-fg       "#dc322f" # red
+set notification-warning-bg     "#586e75" # base01
+set notification-warning-fg     "#dc322f" # red
+set notification-bg             "#586e75" # base01
+set notification-fg             "#b58900" # yellow
+
+set completion-group-bg         "#002b36" # base03
+set completion-group-fg         "#839496" # base0
+set completion-bg               "#073642" # base02
+set completion-fg               "#93a1a1" # base1
+set completion-highlight-bg     "#586e75" # base01
+set completion-highlight-fg     "#eee8d5" # base2
+
+set index-bg                   "#073642" # base02
+set index-fg                   "#93a1a1" # base1
+set index-active-bg             "#586e75" # base01
+set index-active-fg             "#eee8d5" # base2
+
+set recolor                     true
+set recolor-lightcolor          "#002b36" # base03
+set recolor-darkcolor           "#93a1a1" # base1
