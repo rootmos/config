@@ -1,1 +1,1 @@
-/home/gustav/games/riftborne/riftborne.sh
+/home/gustav/games/riftborne/tmx.sh

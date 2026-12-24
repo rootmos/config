@@ -9,9 +9,6 @@ export MANWIDTH=79
 GPG_TTY=$(tty)
 export GPG_TTY
 
-#export TEXHELP_MIRROR=https://mirror.accum.se/mirror/CTAN
-#export TEXHELP_MIRROR=https://mirror.math.princeton.edu/pub/CTAN
-
 #. /home/gustav/.opam/opam-init/init.sh &> /dev/null || true
 
 if command -v k &>/dev/null; then
@@ -58,3 +55,9 @@ if [ -d "$SCRIPTS_DIR" ]; then
 fi
 
 export BE_ON_TIME_CONFIG_DIR="$HOME_GIT_DIR/rutin/be-on-time"
+
+export TWITCH_LISTS=$HOME/lists/twitch
+if [ -d "$HOME_GIT_DIR/twitch-cli" ] && [[ ${TMX_SESSION-} = twitch ]]; then
+    # shellcheck source=/dev/null
+    . "$HOME_GIT_DIR/twitch-cli/browse/channel.sh"
+fi
